@@ -1,0 +1,152 @@
+[
+  {
+    "id": "cmp-01",
+    "region": "General",
+    "structure": "Total Bone Count",
+    "ox": "~208 (Visceral: 2 Os cordis)",
+    "horse": "~200 (No visceral bones)",
+    "dog": "~291 (Visceral: 1 Os penis)",
+    "pig": "~274 (Visceral: 1 Os rostrale)",
+    "fowl": "~169 (Visceral: 2 Os opticus)"
+  },
+  {
+    "id": "cmp-02",
+    "region": "Forelimb",
+    "structure": "Scapula",
+    "ox": "Fossa ratio 1:3; pointed acromion; small coracoid; rudimentary glenoid notch",
+    "horse": "Ratio 1:2; acromion ABSENT; deep glenoid notch; prominent coracoid",
+    "dog": "Central spine (1:1 ratio); blunt acromion at glenoid; coracoid ABSENT",
+    "pig": "Ratio 1:0.8; wide spine bent backward; rudimentary acromion; no notch",
+    "fowl": "Narrow sword-like blade; no spine; articulates with coracoid & clavicle"
+  },
+  {
+    "id": "cmp-03",
+    "region": "Forelimb",
+    "structure": "Humerus",
+    "ox": "Overhanging lateral tuberosity (summit); single bicipital groove; no supratrochlear foramen",
+    "horse": "Bicipital groove divided by intermediate ridge; nutrient foramen medial",
+    "dog": "Large supratrochlear foramen; deltoid tuberosity is a ridge; slender shaft",
+    "pig": "Supratrochlear foramen usually present; teres tubercle absent",
+    "fowl": "Pneumatic bone (pneumatic foramen on medial proximal end)"
+  },
+  {
+    "id": "cmp-04",
+    "region": "Forelimb",
+    "structure": "Radius & Ulna",
+    "ox": "Fused full length; 2 interosseous spaces (proximal & distal)",
+    "horse": "Ulna reaches only distal 1/3 of radius; 1 interosseous space",
+    "dog": "Two separate bones articulating at ends; long narrow interosseous space",
+    "pig": "Two separate bones tightly bound; ulna larger/heavier than radius",
+    "fowl": "Separate; ulna is much thicker and longer than slender radius"
+  },
+  {
+    "id": "cmp-05",
+    "region": "Forelimb",
+    "structure": "Carpals",
+    "ox": "6 bones (Prox: R,I,U,A; Dist: 2+3 fused, 4; 1st absent)",
+    "horse": "7 bones (Prox: R,I,U,A; Dist: 2,3,4; 1st occasional nodule)",
+    "dog": "7 bones (Prox: R+I fused, U,A; Dist: 1,2,3,4)",
+    "pig": "8 bones (Prox: R,I,U,A; Dist: 1,2,3,4 — complete set)",
+    "fowl": "2 free carpals (radial & ulnar); distal row fused in carpometacarpus"
+  },
+  {
+    "id": "cmp-06",
+    "region": "Forelimb",
+    "structure": "Metacarpals",
+    "ox": "2 (Large fused 3rd+4th cannon w/ double cavity + small 5th)",
+    "horse": "3 (Large 3rd cannon + small 2nd & 4th splint bones)",
+    "dog": "5 separate metacarpals (1st shortest; 3rd & 4th longest)",
+    "pig": "4 metacarpals (3rd & 4th large weight-bearing; 2nd & 5th small; 1st absent)",
+    "fowl": "Fused with distal carpals to form Carpometacarpus (3 fused digits)"
+  },
+  {
+    "id": "cmp-07",
+    "region": "Forelimb",
+    "structure": "Digits & Sesamoids",
+    "ox": "2 functional digits (3,4) + 2 dew claws; 6 sesamoids/limb (4 prox + 2 navicular)",
+    "horse": "1 functional digit (3rd); 3 sesamoids/limb (2 prox + 1 navicular)",
+    "dog": "5 digits (1st has 2 phalanges); ungual crest on P3; dorsal + palmar sesamoids",
+    "pig": "4 digits (3,4 main; 2,5 dew claws); 2 prox + 1 distal sesamoid per digit",
+    "fowl": "3 wing digits (alula, major, minor); no sesamoids"
+  },
+  {
+    "id": "cmp-08",
+    "region": "Hindlimb",
+    "structure": "Hip Bone (Os Coxae)",
+    "ox": "Trifid tuber ischii (pin bone); ventral symphyseal tubercle; sharp ischiatic spine",
+    "horse": "Tuber ischii NOT trifid (bifid); ventral tubercle absent; smooth gluteal line",
+    "dog": "Ilia nearly parallel & spoon-shaped; flat ischial tuberosity; convex iliac crest",
+    "pig": "Prominent gluteal line dividing gluteal surface; deep acetabulum",
+    "fowl": "Pelvis open ventrally (no symphysis) for egg laying; ilium fused to synsacrum"
+  },
+  {
+    "id": "cmp-09",
+    "region": "Hindlimb",
+    "structure": "Femur",
+    "ox": "No 3rd trochanter; deep supracondyloid fossa; large medial trochlear ridge",
+    "horse": "Prominent 3rd trochanter; deep notched fovea capitis; deep supracondyloid fossa",
+    "dog": "No 3rd trochanter; supracondyloid fossa absent; 2 fabellae; equal trochlear ridges",
+    "pig": "No 3rd trochanter; supracondyloid fossa absent; massive short shaft",
+    "fowl": "Short cylindrical bone; pneumatic; articulates with tibia & fibula distally"
+  },
+  {
+    "id": "cmp-10",
+    "region": "Hindlimb",
+    "structure": "Patella",
+    "ox": "Triangular, narrow, thick; large medial angle; pointed ventral apex",
+    "horse": "Broad, less triangular, quadrilateral; blunt ventral apex",
+    "dog": "Small, elongated oval/almond-shaped",
+    "pig": "Triangular, laterally compressed, very thick",
+    "fowl": "Small broad sesamoid in front of knee joint"
+  },
+  {
+    "id": "cmp-11",
+    "region": "Hindlimb",
+    "structure": "Tibia & Fibula",
+    "ox": "Sagittal distal grooves; fibula rudimentary; separate lateral malleolus",
+    "horse": "Oblique distal grooves; both malleoli fused to tibia; fibula reaches distal 1/3",
+    "dog": "Full-length slender separate fibula; S-shaped tibial shaft",
+    "pig": "Full-length separate strong fibula; curved tibia",
+    "fowl": "Tibiotarsus (tibia fused with proximal tarsals); thin splint-like fibula"
+  },
+  {
+    "id": "cmp-12",
+    "region": "Hindlimb",
+    "structure": "Tarsals",
+    "ox": "5 bones (Talus, Calcaneus, C+4 fused, 2+3 fused, 1st)",
+    "horse": "6 bones (Talus, Calcaneus, Central, 1+2 fused, 3, 4)",
+    "dog": "7 bones (Talus, Calcaneus, Central, 1, 2, 3, 4 — complete)",
+    "pig": "7 bones (Talus, Calcaneus, Central, 1, 2, 3, 4 — complete)",
+    "fowl": "No free tarsals (fused into Tibiotarsus & Tarsometatarsus)"
+  },
+  {
+    "id": "cmp-13",
+    "region": "Axial",
+    "structure": "Skull & Mandible",
+    "ox": "Cornual process on frontal; foramen orbitorotundum; incomplete mandibular symphysis",
+    "horse": "No horns; extensive foramen lacerum; complete mandibular symphysis fusion",
+    "dog": "Incomplete orbital rim; deep masseteric fossa on mandible; large tympanic bulla",
+    "pig": "Incomplete orbital rim; Os rostrale in snout; high occipital squama",
+    "fowl": "Single occipital condyle; kinetic quadrate bone; toothless beak"
+  },
+  {
+    "id": "cmp-14",
+    "region": "Axial",
+    "structure": "Vertebral Formula",
+    "ox": "C7 T13 L6 S5 Cy15–25",
+    "horse": "C7 T18 L6 S5 Cy16–22",
+    "dog": "C7 T13 L7 S3 Cy18–25",
+    "pig": "C7 T14–15 L6–7 S4 Cy18–24",
+    "fowl": "C14 T7 L+S14 (Synsacrum) Cy4–9"
+  },
+  {
+    "id": "cmp-15",
+    "region": "Axial",
+    "structure": "Ribs & Sternum",
+    "ox": "13 pairs ribs (8 sternal, 5 asternal); 7 flat sternebrae; no clavicle",
+    "horse": "18 pairs ribs (8 sternal, 10 asternal); 7 boat-shaped sternebrae; no clavicle",
+    "dog": "13 pairs ribs (9 sternal, 4 asternal); 8 sternebrae; rudimentary clavicle",
+    "pig": "14–15 pairs ribs (7 sternal); 6 sternebrae; no clavicle",
+    "fowl": "7 pairs ribs (uncinate processes); large keeled sternum; Furcula (wishbone)"
+  }
+]

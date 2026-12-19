@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VetAnat — VCI Osteology Study Tool (Ox-First)</title>
+  <meta name="description" content="Mobile-first Veterinary Anatomy study utility for Indian B.V.Sc. & A.H. students (VCI syllabus, Ox-first). Osteology MCQs, timed Mock Test, Ox vs Horse vs Dog compare tables, Viva flashcards, and blank-and-fill bone spotting plates." />
+  <meta name="keywords" content="Veterinary Anatomy, Osteology MCQs, BVSc AH VCI syllabus, Ox vs Horse scapula, Veterinary bone spotting, Veterinary Viva questions" />
+  <meta property="og:title" content="VetAnat — VCI Osteology Study Tool" />
+  <meta property="og:description" content="Ox-first VCI Veterinary Anatomy Osteology MCQs, timed mock test, comparative tables, viva flashcards, and blank-and-fill spotting plates." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalApplication",
+    "name": "VetAnat Osteology",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "educationalLevel": "B.V.Sc. & A.H. (VCI Syllabus)",
+    "about": "Veterinary Anatomy — Ox-First Osteology"
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand-btn" id="brandHomeBtn" aria-label="VetAnat Home">
+        <span class="brand-mark">VA</span>
+        <span>VetAnat</span>
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button type="button" data-nav="home" class="active">Chapters</button>
+        <button type="button" data-nav="spotting">Spotting</button>
+        <button type="button" data-nav="compare">Compare</button>
+        <button type="button" data-nav="mistakes">Mistakes</button>
+      </nav>
+
+      <div class="header-stats">
+        <span class="stat-pill accent" id="accBadge">0% ACC</span>
+        <span class="stat-pill" id="streakBadge">0 DONE</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- VIEW 1: ZERO-FRICTION HOME -->
+    <section id="view-home" class="view-section active" aria-label="Chapters">
+      <div class="action-grid">
+        <button type="button" class="action-card primary-action" id="quick10Btn">
+          <span class="action-tag">Instant Practice</span>
+          <span class="action-title">Quick 10 MCQs</span>
+          <span class="action-meta">Osteology · Ox-first</span>
+        </button>
+        <button type="button" class="action-card" id="startMockBtn">
+          <span class="action-tag">15 Min Timed</span>
+          <span class="action-title">Mock Test</span>
+          <span class="action-meta">20 VCI exam Qs</span>
+        </button>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h1 class="section-title">VCI Syllabus</h1>
+          <p class="section-sub">B.V.Sc. &amp; A.H. · Ox-first Anatomy</p>
+        </div>
+        <button type="button" class="btn-secondary btn-sm" id="resumeBtn">Resume Quiz</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList"></div>
+    </section>
+
+    <!-- VIEW 2: CHAPTER DETAIL (OSTEOLOGY) -->
+    <section id="view-chapter" class="view-section" aria-label="Osteology Chapter">
+      <div class="chapter-header">
+        <button type="button" class="back-btn" id="backHomeBtn">&larr; Chapters</button>
+        <h2 class="section-title" style="margin:0;">Osteology</h2>
+        <span class="badge-mono active-badge" id="chapterPctBadge">0%</span>
+      </div>
+
+      <div class="tab-bar" role="tablist" aria-label="Chapter Tabs">
+        <button type="button" class="tab-btn active" data-tab="mcqs" role="tab">MCQs</button>
+        <button type="button" class="tab-btn" data-tab="compare" role="tab">Compare</button>
+        <button type="button" class="tab-btn" data-tab="viva" role="tab">Viva</button>
+        <button type="button" class="tab-btn" data-tab="spotting" role="tab">Spotting</button>
+      </div>
+
+      <div id="tab-mcqs" class="tab-panel"></div>
+      <div id="tab-compare" class="tab-panel" style="display:none;"></div>
+      <div id="tab-viva" class="tab-panel" style="display:none;"></div>
+      <div id="tab-spotting" class="tab-panel" style="display:none;"></div>
+    </section>
+
+    <!-- VIEW 3: STANDALONE SPOTTING -->
+    <section id="view-spotting" class="view-section" aria-label="Bone Spotting">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Bone Spotting</h2>
+          <p class="section-sub">Tap pins to study or blank-and-fill</p>
+        </div>
+      </div>
+      <div id="standaloneSpottingMount"></div>
+    </section>
+
+    <!-- VIEW 4: STANDALONE COMPARE -->
+    <section id="view-compare" class="view-section" aria-label="Species Compare">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Ox vs Horse</h2>
+          <p class="section-sub">Toggle any 2+ species side-by-side</p>
+        </div>
+      </div>
+      <div id="standaloneCompareMount"></div>
+    </section>
+
+    <!-- VIEW 5: MISTAKES VAULT -->
+    <section id="view-mistakes" class="view-section" aria-label="Mistakes Vault">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Mistakes Vault</h2>
+          <p class="section-sub">Auto-saved wrong MCQs</p>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn-primary btn-sm" id="retryMistakesBtn">Retry Wrong</button>
+          <button type="button" class="btn-secondary btn-sm" id="clearMistakesBtn">Clear All</button>
+        </div>
+      </div>
+      <div id="mistakesMount"></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Mobile Navigation">
+    <button type="button" data-nav="home" class="active">
+      <span class="nav-icon">01</span>
+      <span>Chapters</span>
+    </button>
+    <button type="button" data-nav="spotting">
+      <span class="nav-icon">ID</span>
+      <span>Spotting</span>
+    </button>
+    <button type="button" data-nav="compare">
+      <span class="nav-icon">VS</span>
+      <span>Compare</span>
+    </button>
+    <button type="button" data-nav="mistakes">
+      <span class="nav-icon" id="mistakesNavCount">0</span>
+      <span>Mistakes</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

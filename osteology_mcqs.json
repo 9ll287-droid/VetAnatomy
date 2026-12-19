@@ -1,0 +1,527 @@
+[
+  {
+    "id": "ost-01",
+    "topic": "General",
+    "species": "OX",
+    "q": "What is the approximate ratio of inorganic to organic matter in mature dry bone?",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "3 : 1",
+      "1 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Mature bone contains 60–70% inorganic mineral salts (chiefly calcium phosphate ~86%) and 30–40% organic ossein, giving an approximate 2:1 ratio.",
+    "simpleEnglish": "Bone is roughly two-thirds hard mineral (calcium salts for rigidity) and one-third soft protein (collagen for flexibility)."
+  },
+  {
+    "id": "ost-02",
+    "topic": "General",
+    "species": "VCI",
+    "q": "Which visceral bone is located in the interventricular septum of the ox heart?",
+    "options": [
+      "Os rostrale",
+      "Os cordis",
+      "Os penis",
+      "Os opticus"
+    ],
+    "answer": 1,
+    "explanation": "Two visceral bones called Os cordis (right larger, left smaller) are embedded in the fibrous rings of the ox heart.",
+    "simpleEnglish": "Visceral bones grow inside soft organs instead of the main skeleton. Os cordis = heart bone of cattle."
+  },
+  {
+    "id": "ost-03",
+    "topic": "General",
+    "species": "VCI",
+    "q": "Match the visceral bone to the correct domestic species: Os rostrale is found in the:",
+    "options": [
+      "Ox",
+      "Horse",
+      "Pig",
+      "Dog"
+    ],
+    "answer": 2,
+    "explanation": "Os rostrale is a small pyramidal visceral bone located in the snout of the pig to aid in rooting.",
+    "simpleEnglish": "Rostrale means snout/nose. Pigs have this extra tip bone to dig firmly in soil."
+  },
+  {
+    "id": "ost-04",
+    "topic": "General",
+    "species": "VCI",
+    "q": "Which of the following is the approximate total number of bones in the skeleton of an adult Ox?",
+    "options": [
+      "169",
+      "200",
+      "208",
+      "291"
+    ],
+    "answer": 2,
+    "explanation": "According to VCI Osteology tables, the Ox has ~208 bones (Horse ~200, Dog ~291, Pig ~274, Fowl ~169).",
+    "simpleEnglish": "Count of bones: Ox 208, Horse 200, Pig 274, Dog 291 (most, due to 5 toes), Fowl 169 (fewest, due to fused bones for flight)."
+  },
+  {
+    "id": "ost-05",
+    "topic": "General",
+    "species": "VCI",
+    "q": "Pneumatic bones containing air spaces lined by mucous membrane are best exemplified in mammals by the:",
+    "options": [
+      "Femur and Tibia",
+      "Frontal and Maxilla",
+      "Carpals and Tarsals",
+      "Scapula and Ilium"
+    ],
+    "answer": 1,
+    "explanation": "Cranial and facial bones like the frontal, maxilla, and sphenoid contain paranasal sinuses, making them pneumatic bones.",
+    "simpleEnglish": "Pneumatic = air-filled. Hollow sinus spaces lighten the heavy head while keeping it strong."
+  },
+  {
+    "id": "ost-06",
+    "topic": "General",
+    "species": "VCI",
+    "q": "Which layer is responsible for the growth in thickness (appositional growth) and repair of a long bone?",
+    "options": [
+      "Articular cartilage",
+      "Periosteum",
+      "Medullary marrow",
+      "Spongy trabeculae"
+    ],
+    "answer": 1,
+    "explanation": "The inner osteogenic layer of the periosteum contains osteoblasts that lay down new bone for circumferential growth and fracture healing.",
+    "simpleEnglish": "Periosteum is the tough outer sleeve around bone; its inner side builds new bone to thicken or heal fractures."
+  },
+  {
+    "id": "ost-07",
+    "topic": "Forelimb",
+    "species": "OX",
+    "q": "In the ox scapula, the ratio of the supraspinous fossa to the infraspinous fossa is:",
+    "options": [
+      "1 : 1",
+      "1 : 2",
+      "1 : 3",
+      "1 : 0.8"
+    ],
+    "answer": 2,
+    "explanation": "The scapular spine in the ox lies close to the cranial border, dividing the lateral surface into a 1:3 ratio (supraspinous : infraspinous).",
+    "simpleEnglish": "The ridge on the ox shoulder blade splits the front and back hollows into 1 part front to 3 parts back (Dog is 1:1)."
+  },
+  {
+    "id": "ost-08",
+    "topic": "Forelimb",
+    "species": "HORSE",
+    "q": "Which anatomical feature clearly distinguishes the scapula of a Horse from that of an Ox?",
+    "options": [
+      "Presence of a sharp acromion process",
+      "Absence of the acromion process and a deep glenoid notch",
+      "Equal 1:1 supraspinous and infraspinous fossae",
+      "Absence of the coracoid process"
+    ],
+    "answer": 1,
+    "explanation": "In the horse scapula, the spine subsides distally without an acromion process, and the rim of the glenoid cavity shows a deep glenoid notch.",
+    "simpleEnglish": "Horse shoulder blade has NO pointed bottom hook (acromion) on its ridge, and has a clear notch on the socket rim."
+  },
+  {
+    "id": "ost-09",
+    "topic": "Forelimb",
+    "species": "DOG",
+    "q": "In which domestic species is the coracoid process of the scapula absent and the spine positioned centrally (1:1)?",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 2,
+    "explanation": "The dog scapula has a central spine (1:1 fossa ratio), a blunt acromion reaching the glenoid level, and an absent coracoid process.",
+    "simpleEnglish": "Dog shoulder blade is split right down the middle (50-50) and lacks the small inner beak-like bump (coracoid)."
+  },
+  {
+    "id": "ost-10",
+    "topic": "Forelimb",
+    "species": "HORSE",
+    "q": "An intermediate ridge dividing the bicipital (intertuberal) groove of the humerus is characteristic of the:",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 1,
+    "explanation": "The horse humerus has a prominent intermediate tubercle/ridge splitting the bicipital groove into two parts for the biceps tendon stay-apparatus.",
+    "simpleEnglish": "Horse upper arm bone has a middle bump inside the front groove, making it a double groove; ox has only a single groove."
+  },
+  {
+    "id": "ost-11",
+    "topic": "Forelimb",
+    "species": "DOG",
+    "q": "The supratrochlear foramen connecting the radial and olecranon fossae of the humerus is a constant feature in the:",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog",
+      "Fowl"
+    ],
+    "answer": 2,
+    "explanation": "In the dog humerus, the thin bone plate between the radial and olecranon fossae is perforated to form a large supratrochlear foramen.",
+    "simpleEnglish": "Dog humerus has a clear see-through hole just above the elbow joint connecting the front and back depressions."
+  },
+  {
+    "id": "ost-12",
+    "topic": "Forelimb",
+    "species": "OX",
+    "q": "How many interosseous spaces are present between the fused radius and ulna of an Ox?",
+    "options": [
+      "None (completely solid)",
+      "One (proximal only)",
+      "Two (proximal and distal)",
+      "One long continuous space"
+    ],
+    "answer": 2,
+    "explanation": "In the ox, the ulna runs the full length of the radius and fuses with it, leaving two distinct gaps: a proximal and a distal interosseous space.",
+    "simpleEnglish": "Ox forearm bones are fused together with TWO small windows (upper and lower); horse ulna stops partway down so it has only ONE."
+  },
+  {
+    "id": "ost-13",
+    "topic": "Forelimb",
+    "species": "OX",
+    "q": "How many carpal bones are present in the forelimb of an Ox, and which carpal is absent?",
+    "options": [
+      "6 carpals; 1st carpal absent (2nd & 3rd fused)",
+      "7 carpals; 1st carpal absent",
+      "8 carpals; none absent",
+      "6 carpals; accessory carpal absent"
+    ],
+    "answer": 0,
+    "explanation": "Ox has 6 carpals: 4 in the proximal row (Radial, Intermediate, Ulnar, Accessory) and 2 in the distal row (fused 2nd+3rd Os magnum and 4th Unciform); the 1st is absent.",
+    "simpleEnglish": "Ox wrist has 6 small bones: 4 in the top row and 2 in the bottom row (bones 2 & 3 are fused, and bone 1 is missing)."
+  },
+  {
+    "id": "ost-14",
+    "topic": "Forelimb",
+    "species": "DOG",
+    "q": "In the Dog, the radial and intermediate carpal bones are fused into a single bone, giving a total carpal count of:",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Dogs have 7 carpals: 3 in the proximal row (fused Radio-intermediate, Ulnar, Accessory) and 4 separate bones (1st to 4th) in the distal row.",
+    "simpleEnglish": "Dog wrist has 7 bones because the top inner two bones fuse into one big block, while all 4 bottom bones stay separate."
+  },
+  {
+    "id": "ost-15",
+    "topic": "Forelimb",
+    "species": "OX",
+    "q": "The large cannon bone (metacarpus) of the Ox represents which fused metacarpals?",
+    "options": [
+      "2nd and 3rd metacarpals",
+      "3rd and 4th metacarpals",
+      "3rd metacarpal alone",
+      "4th and 5th metacarpals"
+    ],
+    "answer": 1,
+    "explanation": "The ox large metacarpal is formed by fusion of the 3rd and 4th metacarpals (with a vertical septum dividing its double medullary cavity), plus a small 5th metacarpal.",
+    "simpleEnglish": "Ox lower foreleg cannon bone is two bones (3rd + 4th) fused side-by-side with a double hollow center; horse uses only the 3rd."
+  },
+  {
+    "id": "ost-16",
+    "topic": "Hindlimb",
+    "species": "OX",
+    "q": "The 'pin bone' of cattle is anatomically the trifid:",
+    "options": [
+      "Tuber coxae",
+      "Tuber sacrale",
+      "Tuber ischii",
+      "Superior ischiatic spine"
+    ],
+    "answer": 2,
+    "explanation": "In the ox, the ischial tuberosity (tuber ischii) is large and trifid (three-pointed), forming the prominent 'pin bone' lateral to the tail base.",
+    "simpleEnglish": "Tuber coxae = hook bone (front hip point); Tuber ischii = pin bone (rear buttock point), which has 3 bumps in cattle."
+  },
+  {
+    "id": "ost-17",
+    "topic": "Hindlimb",
+    "species": "VCI",
+    "q": "Which is the largest foramen in the entire mammalian skeleton?",
+    "options": [
+      "Foramen magnum",
+      "Obturator foramen",
+      "Foramen orbitorotundum",
+      "Supraorbital foramen"
+    ],
+    "answer": 1,
+    "explanation": "The obturator foramen, formed between the pubis and ischium of the os coxae, is the largest foramen in the body.",
+    "simpleEnglish": "Foramen = hole in bone. The huge oval hole in the pelvic floor (obturator foramen) is the biggest hole in the skeleton."
+  },
+  {
+    "id": "ost-18",
+    "topic": "Hindlimb",
+    "species": "HORSE",
+    "q": "A well-developed third trochanter on the lateral border of the shaft of the femur is a hallmark of the:",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 1,
+    "explanation": "The horse femur uniquely possesses a prominent curved third trochanter on its proximal lateral border for the superficial gluteal muscle.",
+    "simpleEnglish": "Horse thigh bone has an extra big hook (3rd trochanter) on its outer side—spot this immediately in practical exams!"
+  },
+  {
+    "id": "ost-19",
+    "topic": "Hindlimb",
+    "species": "DOG",
+    "q": "The two small sesamoid bones located behind the femoral condyles in the gastrocnemius tendon of the Dog are called:",
+    "options": [
+      "Navicular bones",
+      "Fabellae",
+      "Patellae",
+      "Malleoli"
+    ],
+    "answer": 1,
+    "explanation": "Dogs possess two fabellae (vesalius sesamoids) on the caudal aspect of the femoral condyles within the origins of the gastrocnemius muscle.",
+    "simpleEnglish": "Fabellae are two tiny bean-shaped extra bones tucked behind the dog's knee joint."
+  },
+  {
+    "id": "ost-20",
+    "topic": "Hindlimb",
+    "species": "OX",
+    "q": "In the Ox, the distal extremity of the rudimentary fibula persists as a separate small bone known as the:",
+    "options": [
+      "Tibial tarsal",
+      "Lateral malleolus",
+      "Sustentaculum tali",
+      "Medial malleolus"
+    ],
+    "answer": 1,
+    "explanation": "In the ox, the fibula head fuses to the lateral tibial condyle, the shaft is a fibrous cord, and the distal end forms a separate lateral malleolus articulating with tibia and calcaneus.",
+    "simpleEnglish": "Ox fibula has no middle shaft; its bottom end stays as a separate small ankle chip called the lateral malleolus."
+  },
+  {
+    "id": "ost-21",
+    "topic": "Hindlimb",
+    "species": "HORSE",
+    "q": "Which feature of the distal extremity of the Tibia quickly identifies it as belonging to a Horse?",
+    "options": [
+      "Sagittal (straight) articular grooves",
+      "Oblique articular grooves and fused malleoli",
+      "Separate lateral malleolus",
+      "Complete absence of tibial crest"
+    ],
+    "answer": 1,
+    "explanation": "The horse tibia has distinctly oblique distal cochlea grooves (matching the oblique talus ridges) and both malleoli are fused to the tibia.",
+    "simpleEnglish": "Horse lower shin bone has slanted (oblique) ankle grooves, while ox grooves run straight front-to-back."
+  },
+  {
+    "id": "ost-22",
+    "topic": "Hindlimb",
+    "species": "OX",
+    "q": "How many tarsal bones are present in the hock of an Ox?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Ox has 5 tarsals: Tibial (talus), Fibular (calcaneus), fused Central+4th (centroquartal), fused 2nd+3rd, and a small 1st tarsal.",
+    "simpleEnglish": "Tarsal counts: Ox 5, Horse 6, Dog 7, Pig 7. Ox has the fewest because Central+4th and 2nd+3rd fuse."
+  },
+  {
+    "id": "ost-23",
+    "topic": "Hindlimb",
+    "species": "OX",
+    "q": "The total number of sesamoid bones in one forelimb (or hindlimb) distal to the cannon bone in an Ox is:",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Each ox limb has 6 sesamoids: 4 proximal sesamoids (2 per digit at the fetlock) and 2 distal (navicular) sesamoids (1 per digit at the coffin joint).",
+    "simpleEnglish": "Ox has 2 toes per foot × (2 upper + 1 lower sesamoid) = 6 sesamoids per foot (Horse has 1 toe = 3 sesamoids)."
+  },
+  {
+    "id": "ost-24",
+    "topic": "Skull",
+    "species": "OX",
+    "q": "Which bone is recognized as the hardest bone in the entire animal skeleton?",
+    "options": [
+      "Mandible",
+      "Petrous temporal bone",
+      "Occipital condyle",
+      "Femur diaphysis"
+    ],
+    "answer": 1,
+    "explanation": "The petrous part of the temporal bone (housing the inner ear) is the densest and hardest bone in the skeleton.",
+    "simpleEnglish": "Petrous literally means 'rock-like'—this rock-hard inner-ear bone protects the delicate hearing organs."
+  },
+  {
+    "id": "ost-25",
+    "topic": "Skull",
+    "species": "OX",
+    "q": "In the Ox skull, the foramen orbitorotundum is formed by the fusion of the orbital fissure and foramen rotundum. Which cranial nerves pass through it?",
+    "options": [
+      "CN II, III, IV only",
+      "CN III, IV, VI and ophthalmic & maxillary branches of CN V",
+      "CN VII and VIII",
+      "CN IX, X, XI"
+    ],
+    "answer": 1,
+    "explanation": "The ox foramen orbitorotundum transmits cranial nerves III (oculomotor), IV (trochlear), VI (abducens), and the ophthalmic and maxillary divisions of CN V (trigeminal).",
+    "simpleEnglish": "This big combined skull opening in cattle carries the eye-moving nerves (3, 4, 6) plus two face-sensation branches of nerve 5."
+  },
+  {
+    "id": "ost-26",
+    "topic": "Skull",
+    "species": "OX",
+    "q": "The cornual process (horn core) in cattle arises from which skull bone?",
+    "options": [
+      "Parietal bone",
+      "Occipital bone",
+      "Frontal bone",
+      "Temporal bone"
+    ],
+    "answer": 2,
+    "explanation": "The cornual processes project from the posterolateral angles of the extensive frontal bone (torus frontalis) in horned ruminants.",
+    "simpleEnglish": "Cattle horns grow directly out of the huge forehead bone (frontal bone), and the frontal sinus extends inside them."
+  },
+  {
+    "id": "ost-27",
+    "topic": "Skull",
+    "species": "DOG",
+    "q": "Which domestic species has an incomplete bony orbital rim (closed laterally by the orbital ligament)?",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog and Pig",
+      "Ox and Horse"
+    ],
+    "answer": 2,
+    "explanation": "Both the dog and pig have an incomplete bony orbit laterally, bridged in life by the orbital ligament; ox and horse have a complete bony rim.",
+    "simpleEnglish": "In dogs and pigs, the bony ring around the eye has an open gap on the outer side closed by a tough band."
+  },
+  {
+    "id": "ost-28",
+    "topic": "Skull",
+    "species": "OX",
+    "q": "How does the mandibular symphysis of an adult Ox differ from that of an adult Horse?",
+    "options": [
+      "Completely fused in Ox, unfused in Horse",
+      "Incompletely fused (fibrocartilaginous) in Ox, completely ossified in Horse",
+      "Absent in both species",
+      "Contains an extra intermandibular bone in Ox"
+    ],
+    "answer": 1,
+    "explanation": "The two halves of the ox mandible do not completely ossify at the symphysis even in old age, whereas they fuse completely early in life in the horse.",
+    "simpleEnglish": "Left and right lower jaws stay slightly flexible at the chin joint in cattle, but weld into one solid bone in horses."
+  },
+  {
+    "id": "ost-29",
+    "topic": "Vertebrae",
+    "species": "OX",
+    "q": "What is the correct vertebral formula of an Ox?",
+    "options": [
+      "C7 T18 L6 S5 Cy16-22",
+      "C7 T13 L6 S5 Cy15-25",
+      "C7 T13 L7 S3 Cy18-25",
+      "C7 T14-15 L6-7 S4 Cy18-24"
+    ],
+    "answer": 1,
+    "explanation": "Ox: C7 T13 L6 S5 Cy15–25. (Horse: C7 T18 L6 S5; Dog: C7 T13 L7 S3; Pig: C7 T14-15 L6-7 S4; Fowl: C14 T7 L+S14 Cy4-9).",
+    "simpleEnglish": "Remember Ox = 7 neck, 13 chest, 6 loin, 5 fused hip (sacral), 15–25 tail vertebrae."
+  },
+  {
+    "id": "ost-30",
+    "topic": "Vertebrae",
+    "species": "VCI",
+    "q": "Which cervical vertebra lacks a foramen transversarium and bears caudal costal facets for the first pair of ribs?",
+    "options": [
+      "Atlas (C1)",
+      "Axis (C2)",
+      "6th Cervical (C6)",
+      "7th Cervical (C7)"
+    ],
+    "answer": 3,
+    "explanation": "The 7th cervical vertebra (C7) has a tall spinous process, NO transverse foramen, and caudal costal demifacets for the 1st rib head.",
+    "simpleEnglish": "C7 is the last neck bone before the chest—it drops the side artery hole and adds a half-socket for the 1st rib."
+  },
+  {
+    "id": "ost-31",
+    "topic": "Vertebrae",
+    "species": "OX",
+    "q": "The spout-like odontoid process (dens) is the hallmark identification landmark of which vertebra?",
+    "options": [
+      "Atlas (C1)",
+      "Axis (C2)",
+      "6th Cervical (C6)",
+      "1st Thoracic (T1)"
+    ],
+    "answer": 1,
+    "explanation": "The Axis (C2) bears the prominent spout-like odontoid process anteriorly, which pivots inside the fovea dentis of the Atlas (C1).",
+    "simpleEnglish": "Dens means tooth-like peg. The 2nd neck bone has a spout-shaped peg so the head can shake 'no' side-to-side."
+  },
+  {
+    "id": "ost-32",
+    "topic": "Vertebrae",
+    "species": "FOWL",
+    "q": "In the Fowl, the fused mass formed by the last thoracic, lumbar, sacral, and first few coccygeal vertebrae is called the:",
+    "options": [
+      "Pygostyle",
+      "Synsacrum",
+      "Notarium",
+      "Furcula"
+    ],
+    "answer": 1,
+    "explanation": "The synsacrum is a rigid fused bony roof (L+S = 14 segments) fused with the ilium to stabilize the bird during flight and bipedal standing.",
+    "simpleEnglish": "Syn = fused together. Birds weld their lower back and hip vertebrae into one solid plate called the synsacrum."
+  },
+  {
+    "id": "ost-33",
+    "topic": "Thorax",
+    "species": "OX",
+    "q": "How many pairs of ribs are present in the Ox, and how are they divided into sternal and asternal ribs?",
+    "options": [
+      "18 pairs (8 sternal, 10 asternal)",
+      "13 pairs (8 sternal, 5 asternal)",
+      "13 pairs (9 sternal, 4 asternal)",
+      "14 pairs (7 sternal, 7 asternal)"
+    ],
+    "answer": 1,
+    "explanation": "The Ox has 13 pairs of ribs: 8 sternal (true) ribs attaching directly to the sternum and 5 asternal (false) ribs forming the costal arch.",
+    "simpleEnglish": "Ox has 13 rib pairs: the first 8 connect straight to the breastbone (true), and the last 5 join indirectly via cartilage."
+  },
+  {
+    "id": "ost-34",
+    "topic": "Thorax",
+    "species": "HORSE",
+    "q": "How many sternebrae compose the boat-shaped (keel-like) sternum of the Horse?",
+    "options": [
+      "6 sternebrae",
+      "7 sternebrae",
+      "8 sternebrae",
+      "5 sternebrae"
+    ],
+    "answer": 1,
+    "explanation": "Both the Horse and Ox have 7 sternebrae; the horse sternum is laterally compressed anteriorly (boat-shaped/cariniform), while the ox sternum is wide and flat.",
+    "simpleEnglish": "Horse breastbone has 7 segments shaped like a narrow boat keel; ox breastbone also has 7 segments but is flat and broad."
+  },
+  {
+    "id": "ost-35",
+    "topic": "Thorax",
+    "species": "DOG",
+    "q": "In which domestic mammal is a rudimentary clavicle (collarbone) embedded in the brachiocephalicus muscle?",
+    "options": [
+      "Ox",
+      "Horse",
+      "Dog",
+      "Pig"
+    ],
+    "answer": 2,
+    "explanation": "Clavicle is absent in ox, horse, and pig, but persists as a small rudimentary tendinous/bony vestige inside the brachiocephalicus muscle in the dog (and cat).",
+    "simpleEnglish": "Grazing animals (ox, horse, pig) have no collarbone at all; dogs keep a tiny leftover sliver inside a neck-shoulder muscle."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "v-01",
+    "topic": "General",
+    "q": "Define Osteology.",
+    "a": "The branch of anatomy dealing with the study of bones forming the skeleton."
+  },
+  {
+    "id": "v-02",
+    "topic": "General",
+    "q": "Name the 4 visceral bones and their species.",
+    "a": "Os cordis (Ox), Os penis (Dog), Os rostrale (Pig), Os opticus (Fowl)."
+  },
+  {
+    "id": "v-03",
+    "topic": "General",
+    "q": "Which is the largest long bone in the ox body?",
+    "a": "Femur (also called the round bone)."
+  },
+  {
+    "id": "v-04",
+    "topic": "General",
+    "q": "Which is the hardest bone in the skeleton?",
+    "a": "Petrous part of the temporal bone."
+  },
+  {
+    "id": "v-05",
+    "topic": "General",
+    "q": "Which is the largest sesamoid bone in the body?",
+    "a": "Patella (kneecap)."
+  },
+  {
+    "id": "v-06",
+    "topic": "General",
+    "q": "Which is the largest foramen in the mammalian skeleton?",
+    "a": "Obturator foramen of the hip bone (os coxae)."
+  },
+  {
+    "id": "v-07",
+    "topic": "General",
+    "q": "What is the function of red vs yellow bone marrow?",
+    "a": "Red marrow produces blood cells (hematopoiesis); yellow marrow stores fat in adult diaphyses."
+  },
+  {
+    "id": "v-08",
+    "topic": "General",
+    "q": "What is a pneumatic bone? Give one mammalian example.",
+    "a": "A bone containing air-filled sinuses lined by mucosa; e.g., frontal or maxilla."
+  },
+  {
+    "id": "v-09",
+    "topic": "Forelimb",
+    "q": "How do you instantly tell a Horse scapula from an Ox scapula?",
+    "a": "Horse lacks an acromion process and has a deep glenoid notch; Ox has a pointed acromion and 1:3 fossa ratio."
+  },
+  {
+    "id": "v-10",
+    "topic": "Forelimb",
+    "q": "How do you identify a Dog scapula in 3 seconds?",
+    "a": "Spine divides lateral surface 1:1, coracoid process is absent, and acromion is blunt at glenoid level."
+  },
+  {
+    "id": "v-11",
+    "topic": "Forelimb",
+    "q": "How do you determine side (left/right) of an Ox scapula?",
+    "a": "Spine faces laterally, narrow supraspinous fossa faces cranially, glenoid cavity faces ventrally."
+  },
+  {
+    "id": "v-12",
+    "topic": "Forelimb",
+    "q": "What is the key difference in the bicipital groove of Ox vs Horse humerus?",
+    "a": "Single groove in Ox; divided into two by an intermediate ridge in Horse."
+  },
+  {
+    "id": "v-13",
+    "topic": "Forelimb",
+    "q": "Which species has a supratrochlear foramen in the humerus?",
+    "a": "Dog (constant) and Pig (usually present); absent in Ox and Horse."
+  },
+  {
+    "id": "v-14",
+    "topic": "Forelimb",
+    "q": "Name the two interosseous spaces in the Ox forearm.",
+    "a": "Proximal and distal interosseous spaces between the fused radius and ulna."
+  },
+  {
+    "id": "v-15",
+    "topic": "Forelimb",
+    "q": "List the 6 carpal bones of the Ox.",
+    "a": "Proximal: Radial, Intermediate, Ulnar, Accessory. Distal: Fused 2nd+3rd (Os magnum) and 4th (Unciform)."
+  },
+  {
+    "id": "v-16",
+    "topic": "Forelimb",
+    "q": "What are splint bones in the Horse?",
+    "a": "The small 2nd and 4th metacarpals (or metatarsals) lying behind the large 3rd cannon bone."
+  },
+  {
+    "id": "v-17",
+    "topic": "Forelimb",
+    "q": "How can you tell Ox metacarpus from metatarsus?",
+    "a": "Metacarpus is shorter, wider, and D-shaped in cross-section; metatarsus is longer, four-sided, with a deeper dorsal vascular groove."
+  },
+  {
+    "id": "v-18",
+    "topic": "Hindlimb",
+    "q": "Name the three bones that fuse to form the Os Coxae (hip bone).",
+    "a": "Ilium, Ischium, and Pubis — meeting at the acetabulum."
+  },
+  {
+    "id": "v-19",
+    "topic": "Hindlimb",
+    "q": "What are the 'hook bone' and 'pin bone' in cattle?",
+    "a": "Hook bone = Tuber coxae (lateral ilium angle); Pin bone = trifid Tuber ischii (caudal ischium)."
+  },
+  {
+    "id": "v-20",
+    "topic": "Hindlimb",
+    "q": "What single landmark identifies a Horse femur immediately?",
+    "a": "A prominent curved third trochanter on the lateral border of the shaft."
+  },
+  {
+    "id": "v-21",
+    "topic": "Hindlimb",
+    "q": "What are fabellae and in which species are they found?",
+    "a": "Two small sesamoid bones behind the femoral condyles in the gastrocnemius tendon of the Dog."
+  },
+  {
+    "id": "v-22",
+    "topic": "Hindlimb",
+    "q": "What is the lateral malleolus in the Ox?",
+    "a": "A separate small bone representing the distal extremity of the rudimentary fibula."
+  },
+  {
+    "id": "v-23",
+    "topic": "Hindlimb",
+    "q": "List the 5 tarsal bones of the Ox.",
+    "a": "Tibial (talus), Fibular (calcaneus), fused Central+4th, fused 2nd+3rd, and 1st tarsal."
+  },
+  {
+    "id": "v-24",
+    "topic": "Skull",
+    "q": "Name the 3 unpaired cranial bones of the skull.",
+    "a": "Occipital, Sphenoid, and Ethmoid bones."
+  },
+  {
+    "id": "v-25",
+    "topic": "Skull",
+    "q": "What is the torus frontalis in cattle?",
+    "a": "The prominent transverse frontal eminence between the horn cores (cornual processes) forming the poll."
+  },
+  {
+    "id": "v-26",
+    "topic": "Skull",
+    "q": "Which cranial nerves exit through the foramen orbitorotundum in Ox?",
+    "a": "CN III, IV, VI, and the ophthalmic and maxillary divisions of CN V."
+  },
+  {
+    "id": "v-27",
+    "topic": "Vertebrae",
+    "q": "Give the vertebral formula of Ox and Horse.",
+    "a": "Ox: C7 T13 L6 S5 Cy15–25. Horse: C7 T18 L6 S5 Cy16–22."
+  },
+  {
+    "id": "v-28",
+    "topic": "Vertebrae",
+    "q": "How do you distinguish the Atlas (C1) from the Axis (C2)?",
+    "a": "Atlas is a ring with broad wings and no body/spine; Axis has an anterior spout-like odontoid process (dens) and a large blade-like dorsal spine."
+  },
+  {
+    "id": "v-29",
+    "topic": "Vertebrae",
+    "q": "Why is the 6th cervical vertebra (C6) unique?",
+    "a": "Its transverse process expands into a broad ventral quadrilateral plate, and it lacks a ventral spine."
+  },
+  {
+    "id": "v-30",
+    "topic": "Thorax",
+    "q": "What is the difference between sternal (true) and asternal (false) ribs?",
+    "a": "Sternal ribs attach directly to the sternum via costal cartilages (8 pairs in Ox); asternal ribs attach indirectly forming the costal arch (5 pairs in Ox)."
+  }
+]
